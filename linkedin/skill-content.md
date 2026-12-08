@@ -1,0 +1,28 @@
+> # LinkedIn Skills
+
+- Artificial Intelligence (AI)
+- Cybersecurity
+- Large Language Models (LLM)
+- Agentic AI
+- LangChain
+- LangGraph
+- Model Context Protocol (MCP)
+- Deep Learning
+- Computer Vision
+- Convolutional Neural Networks (CNN)
+- OpenCV
+- Penetration Testing
+- Red Teaming
+- Threat Modeling
+- Cryptography
+- Security Research
+- Full-Stack Development
+- Next.js
+- NestJS
+- FastAPI
+- Python (Programming Language)
+- TypeScript
+- PostgreSQL
+- Docker
+- CI/CD
+- Linux
