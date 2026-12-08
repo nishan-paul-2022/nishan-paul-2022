@@ -25,4 +25,7 @@ Built as a monorepo with Next.js 16, NestJS 11, and Tailwind CSS v4, it delivers
 ```
 
 **Media** — attach `images/barcody.gif`
-Page-by-page overview to capture: Landing → Sign in → User dashboard / scan → Scan results & analytics → Admin dashboard → Admin management views.
+Scroll-through of the live landing/feature showcase. Captured live from barcody.kaiofficial.xyz.
+> ⚠️ The user & admin dashboards (scanning, analytics, management) are behind Google login and are **not** in this GIF. To include them, record a short screen walk while logged in — I can then rebuild the GIF.
+
+![Barcody walkthrough](images/barcody.gif)

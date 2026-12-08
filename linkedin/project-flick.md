@@ -25,4 +25,6 @@ No accounts, no server storage — files flow end-to-end between devices. Built 
 ```
 
 **Media** — attach `images/flick.gif`
-Page-by-page overview to capture: Landing → Create / join room → Connected peers → Selecting & sending files → Live transfer progress → Transfer complete.
+Full walkthrough — landing/feature scroll + the `/share` room page. Captured live from flick.kaiofficial.xyz (no login required, so this is the real app).
+
+![Flick walkthrough](images/flick.gif)

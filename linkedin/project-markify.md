@@ -25,4 +25,7 @@ Built with Next.js, Playwright, and Tailwind CSS v4, it offers a real-time side-
 ```
 
 **Media** — attach `images/markify.gif`
-Page-by-page overview to capture: Landing → Editor (live preview) → Mermaid diagram render → Converter / export to PDF → Saved documents.
+Scroll-through of the live landing/feature showcase. Captured live from markify.kaiofficial.xyz.
+> ⚠️ The editor, converter and dashboard are behind Google login and are **not** in this GIF. To include them, record a short screen walk while logged in — I can then rebuild the GIF.
+
+![Markify walkthrough](images/markify.gif)

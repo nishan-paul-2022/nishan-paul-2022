@@ -26,4 +26,7 @@ Built to answer a hard research question: how good is an AI agent at breaking in
 ```
 
 **Media** — attach `images/redgrid-eval.gif`
-Page-by-page overview to capture: Landing → Dashboard → Agent run / evaluation view → Run trace / results → Benchmark comparison.
+Scroll-through of the live landing/feature showcase (Agentic Red Team hero → "How RedGrid Works" → benchmarks). Captured live from redgrid-eval.kaiofficial.xyz.
+> ⚠️ The signed-in dashboard (overview, runs, live-run, findings, comparison, cost, lab) is behind Google login and is **not** in this GIF. To include it, record a short screen walk while logged in and drop the frames in — I can then rebuild the GIF.
+
+![RedGrid Eval walkthrough](images/redgrid-eval.gif)
