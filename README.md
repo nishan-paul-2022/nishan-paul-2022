@@ -1,4 +1,4 @@
-<img align="right" width="44" src="assets/showreel.svg" alt="KAI app showcase" />
+<img align="right" width="32" src="assets/showreel.svg" alt="KAI app showcase" />
 
 <div align="center">
 
@@ -526,7 +526,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 
 | Repository | Focus | Commits |
 | :--- | :--- | :---: |
-| 📚 [PMICS-July-2025-Batch-05](https://github.com/nishan-paul-2022/PMICS-July-2025-Batch-05) | MSc coursework &amp; labs (Univ. of Dhaka) | `2,214` |
+| 📚 [PMICS-July-2025-Batch-05](https://github.com/nishan-paul-2022/PMICS-July-2025-Batch-05) | MSc coursework &amp; labs (DU) | `2,214` |
 | 🟨 [javascript](https://github.com/nishan-paul-2022/javascript) | JavaScript deep-dives | `247` |
 | 🔡 [language-c](https://github.com/nishan-paul-2022/language-c) | C language &amp; systems | `104` |
 | 🧩 [fringecore-coding-interview-preparation](https://github.com/nishan-paul-2022/fringecore-coding-interview-preparation) | Interview preparation | `77` |
