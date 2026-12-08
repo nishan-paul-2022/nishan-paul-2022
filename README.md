@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://kaiofficial.xyz" target="_blank" rel="noopener noreferrer">
-    <img src="assets/logo-kai.svg" alt="KAI Logo" width="200" />
+    <img src="assets/logo-company.svg" alt="KAI Logo" width="200" />
   </a>
 
   # 🦅 Nishan Paul
@@ -85,15 +85,15 @@ Hi, I'm **Paul**. A passionate software engineer with a deep fascination for bui
   <table align="center" style="width: 100%; border-collapse: collapse;">
     <tr>
       <td width="50%" align="center" style="padding: 20px; border: 1px solid #30363d; border-radius: 10px;">
-        <a href="https://github.com/nishan-paul-2022/cmatrix-agentic-red-team">
-          <b>🛡️ CMatrix</b>
+        <a href="https://github.com/nishan-paul-2022/redgrid-eval-agentic-red-team">
+          <b>🛡️ RedGrid</b>
         </a>
         <p><b>AI-Powered VAPT Orchestrator</b><br /><i>Autonomous scanning via multi-agent orchestration.</i></p>
         <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain" alt="LangGraph" />
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
         <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery" />
         <br /><br />
-        <a href="https://cmatrix.kaiofficial.xyz" target="_blank" rel="noopener noreferrer">
+        <a href="https://redgrid-eval.kaiofficial.xyz" target="_blank" rel="noopener noreferrer">
           <img src="https://img.shields.io/badge/Live_Application-🚀-purple?style=for-the-badge" height="25" alt="Live App" />
         </a>
       </td>
@@ -386,13 +386,13 @@ Hi, I'm **Paul**. A passionate software engineer with a deep fascination for bui
         <img src='https://img.shields.io/badge/Commit-624-blue?style=flat-square' /> <img src='https://img.shields.io/badge/LOC-41.4k-333?style=flat-square' />
       </td>
       <td width="50%" align="center" style="padding: 10px; border: 1px solid #30363d;">
-        🤖 <a href="https://github.com/nishan-paul-2022/cmatrix-agentic-red-team"><b>cmatrix-agentic-red-team</b></a> <br /> 
+        🤖 <a href="https://github.com/nishan-paul-2022/redgrid-eval-agentic-red-team"><b>redgrid-eval-agentic-red-team</b></a> <br /> 
         <img src='https://img.shields.io/badge/Commit-163-blue?style=flat-square' /> <img src='https://img.shields.io/badge/LOC-35.5k-333?style=flat-square' />
       </td>
     </tr>
     <tr>
       <td width="50%" align="center" style="padding: 10px; border: 1px solid #30363d;">
-        🛡️ <a href="https://github.com/nishan-paul-2022/cmatrix-lab-a-vulnerable-web-app"><b>cmatrix-lab-a-vulnerable-web-app</b></a> <br /> 
+        🛡️ <a href="https://github.com/nishan-paul-2022/redgrid-lab-a-vulnerable-web-app"><b>redgrid-lab-a-vulnerable-web-app</b></a> <br /> 
         <img src='https://img.shields.io/badge/Commit-100-blue?style=flat-square' /> <img src='https://img.shields.io/badge/LOC-17.6k-333?style=flat-square' />
       </td>
       <td width="50%" align="center" style="padding: 10px; border: 1px solid #30363d;">
