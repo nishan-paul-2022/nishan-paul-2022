@@ -105,7 +105,7 @@ A love for logical thinking and a strong problem-solving foundation that led me 
 
 ## 4. Motijheel Government Boys' High School
 
-![School Building, Motijheel Government Boys' High School](images/01-mgbh.jpg)
+![School Building, Motijheel Government Boys' High School](images/01-mgbh.png)
 
 | Field | Entry |
 |---|---|
