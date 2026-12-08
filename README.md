@@ -4,11 +4,11 @@
     <img src="assets/logo-company.svg" alt="KAI Logo" width="200" />
   </a>
 
-  # 🦅 Nishan Paul
+  # 🦇 Nishan Paul
   ### **Fullstack AI Engineer | DevOps | Cybersecurity | Research**
 
   <a href="https://github.com/nishan-paul-2022" target="_blank" rel="noopener noreferrer">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00F07C&center=true&vCenter=true&width=640&height=40&lines=Agentic+Cybersecurity+Engineer;Red+Team+%C3%97+Blue+Team+Operations;Building+KAI+%E2%80%94+a+Live+Ecosystem+of+AI-Powered+Systems;MSc+in+Cybersecurity+%40+University+of+Dhaka" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00F07C&background=00000000&center=true&vCenter=true&width=640&height=45&lines=MSc+in+Cybersecurity+%40+University+of+Dhaka;Agentic+Cybersecurity+Engineer;Building+KAI+%E2%80%94+a+Live+Ecosystem+of+AI-Powered+Systems" alt="Typing SVG" />
   </a>
 
   <p align="center">
