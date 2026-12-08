@@ -5,7 +5,7 @@
   </a>
 
   # 🦇 Nishan Paul
-  ### **Fullstack AI Engineer | DevOps | Cybersecurity | Research**
+  ### **Fullstack AI | DevOps | Cybersecurity | Research**
 
   <a href="https://github.com/nishan-paul-2022" target="_blank" rel="noopener noreferrer">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00F07C&background=00000000&center=true&vCenter=true&width=640&height=45&lines=MSc+in+Cybersecurity+%40+University+of+Dhaka;Agentic+Cybersecurity+Engineer;Building+KAI+%E2%80%94+a+Live+Ecosystem+of+AI-Powered+Systems" alt="Typing SVG" />
@@ -31,9 +31,9 @@
 
   <p align="center">
     <img src="https://img.shields.io/badge/Repositories-43-6e40c9?style=flat-square&logo=github&logoColor=white" alt="Repos" />
-    <img src="https://img.shields.io/badge/Commits-10,443-a371f7?style=flat-square&logo=git&logoColor=white" alt="Commits" />
+    <img src="https://img.shields.io/badge/Commits-10,000+-a371f7?style=flat-square&logo=git&logoColor=white" alt="Commits" />
     <img src="https://img.shields.io/badge/Live_KAI_Apps-6-00F07C?style=flat-square&logo=vercel&logoColor=black" alt="Live Apps" />
-    <img src="https://img.shields.io/badge/Coding_Streak-345_days-f85149?style=flat-square&logo=hotjar&logoColor=white" alt="Streak" />
+    <img src="https://img.shields.io/badge/Coding_Streak-340+_days-f85149?style=flat-square&logo=hotjar&logoColor=white" alt="Streak" />
   </p>
 
 </div>
@@ -389,24 +389,24 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
   <table width="100%" style="border-collapse: collapse; border: none; border-spacing: 15px;">
     <tr>
       <td width="33%" align="center" style="padding: 25px; border: 1px solid #30363d; border-radius: 15px; background: rgba(35, 134, 54, 0.05);">
-        <img src="https://img.shields.io/badge/EXPERIENCE_TENURE-4.9_YEARS-3fb950?style=for-the-badge&logo=opsgenie&logoColor=white" height="35" />
+        <img src="https://img.shields.io/badge/EXPERIENCE_TENURE-5_YEARS-3fb950?style=for-the-badge&logo=opsgenie&logoColor=white" height="35" />
       </td>
       <td width="33%" align="center" style="padding: 25px; border: 1px solid #30363d; border-radius: 15px; background: rgba(88, 166, 255, 0.05);">
-        <img src="https://img.shields.io/badge/COMMIT_VELOCITY-179_PER_MO-blue?style=for-the-badge&logo=speedtest&logoColor=white" height="35" />
+        <img src="https://img.shields.io/badge/COMMIT_VELOCITY-180_PER_MO-blue?style=for-the-badge&logo=speedtest&logoColor=white" height="35" />
       </td>
       <td width="33%" align="center" style="padding: 25px; border: 1px solid #30363d; border-radius: 15px; background: rgba(163, 113, 247, 0.05);">
-        <img src="https://img.shields.io/badge/TOTAL_COMMITS-10,443-a371f7?style=for-the-badge&logo=git&logoColor=white" height="35" />
+        <img src="https://img.shields.io/badge/TOTAL_COMMITS-10,000+-a371f7?style=for-the-badge&logo=git&logoColor=white" height="35" />
       </td>
     </tr>
     <tr>
       <td width="33%" align="center" style="padding: 25px; border: 1px solid #30363d; border-radius: 15px; background: rgba(248, 81, 73, 0.05);">
-        <img src="https://img.shields.io/badge/CODING_STREAK-345_DAYS_🔥-f85149?style=for-the-badge&logo=hotjar&logoColor=white" height="35" />
+        <img src="https://img.shields.io/badge/CODING_STREAK-340+_DAYS_🔥-f85149?style=for-the-badge&logo=hotjar&logoColor=white" height="35" />
       </td>
       <td width="33%" align="center" style="padding: 25px; border: 1px solid #30363d; border-radius: 15px; background: rgba(210, 153, 34, 0.05);">
-        <img src="https://img.shields.io/badge/SYSTEM_DENSITY-11.6k_LOC/REPO-d29922?style=for-the-badge&logo=files&logoColor=white" height="35" />
+        <img src="https://img.shields.io/badge/SYSTEM_DENSITY-12k_LOC/REPO-d29922?style=for-the-badge&logo=files&logoColor=white" height="35" />
       </td>
       <td width="33%" align="center" style="padding: 25px; border: 1px solid #30363d; border-radius: 15px; background: rgba(240, 246, 252, 0.05);">
-        <img src="https://img.shields.io/badge/SOURCE_CODE_VOLUME-496,941_LOC-f0f6fc?style=for-the-badge&logo=github&logoColor=black" height="35" />
+        <img src="https://img.shields.io/badge/SOURCE_CODE_VOLUME-~500K_LOC-f0f6fc?style=for-the-badge&logo=github&logoColor=black" height="35" />
       </td>
     </tr>
   </table>
@@ -419,16 +419,16 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 > *Share of source &amp; markup across all 43 repositories (data/docs/config excluded).*
 
 <div align="center">
-  <img src='https://img.shields.io/badge/TypeScript-32.2%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white' />
-  <img src='https://img.shields.io/badge/CSS-17.4%25-1572B6?style=for-the-badge&logo=css3&logoColor=white' />
-  <img src='https://img.shields.io/badge/HTML-15.4%25-E34F26?style=for-the-badge&logo=html5&logoColor=white' />
-  <img src='https://img.shields.io/badge/C++-9.3%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white' />
-  <img src='https://img.shields.io/badge/JavaScript-9.0%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black' />
-  <img src='https://img.shields.io/badge/Python-7.0%25-3776AB?style=for-the-badge&logo=python&logoColor=white' />
-  <img src='https://img.shields.io/badge/C-5.0%25-A8B9CC?style=for-the-badge&logo=c&logoColor=black' />
-  <img src='https://img.shields.io/badge/Dart-2.5%25-0175C2?style=for-the-badge&logo=dart&logoColor=white' />
-  <img src='https://img.shields.io/badge/PHP-1.5%25-777BB4?style=for-the-badge&logo=php&logoColor=white' />
-  <img src='https://img.shields.io/badge/SQL-0.5%25-003B57?style=for-the-badge&logo=postgresql&logoColor=white' />
+  <img src='https://img.shields.io/badge/TypeScript-32%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white' />
+  <img src='https://img.shields.io/badge/CSS-17%25-1572B6?style=for-the-badge&logo=css3&logoColor=white' />
+  <img src='https://img.shields.io/badge/HTML-15%25-E34F26?style=for-the-badge&logo=html5&logoColor=white' />
+  <img src='https://img.shields.io/badge/C++-9%25-00599C?style=for-the-badge&logo=cplusplus&logoColor=white' />
+  <img src='https://img.shields.io/badge/JavaScript-9%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black' />
+  <img src='https://img.shields.io/badge/Python-7%25-3776AB?style=for-the-badge&logo=python&logoColor=white' />
+  <img src='https://img.shields.io/badge/C-5%25-A8B9CC?style=for-the-badge&logo=c&logoColor=black' />
+  <img src='https://img.shields.io/badge/Dart-3%25-0175C2?style=for-the-badge&logo=dart&logoColor=white' />
+  <img src='https://img.shields.io/badge/PHP-2%25-777BB4?style=for-the-badge&logo=php&logoColor=white' />
+  <img src='https://img.shields.io/badge/SQL-1%25-003B57?style=for-the-badge&logo=postgresql&logoColor=white' />
 </div>
 
 ---
@@ -436,13 +436,13 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 ## 📅 Commit Activity (Weekly Avg)
 
 <div align="center">
-  <img src='https://img.shields.io/badge/Mon-5.67-333?style=flat-square' />
-  <img src='https://img.shields.io/badge/Tue-6.89-00F07C?style=flat-square' />
-  <img src='https://img.shields.io/badge/Wed-6.34-3fb950?style=flat-square' />
-  <img src='https://img.shields.io/badge/Thu-6.22-3fb950?style=flat-square' />
-  <img src='https://img.shields.io/badge/Fri-5.25-333?style=flat-square' />
-  <img src='https://img.shields.io/badge/Sat-5.13-333?style=flat-square' />
-  <img src='https://img.shields.io/badge/Sun-5.71-333?style=flat-square' />
+  <img src='https://img.shields.io/badge/Mon-6-333?style=flat-square' />
+  <img src='https://img.shields.io/badge/Tue-7-00F07C?style=flat-square' />
+  <img src='https://img.shields.io/badge/Wed-6-3fb950?style=flat-square' />
+  <img src='https://img.shields.io/badge/Thu-6-3fb950?style=flat-square' />
+  <img src='https://img.shields.io/badge/Fri-5-333?style=flat-square' />
+  <img src='https://img.shields.io/badge/Sat-5-333?style=flat-square' />
+  <img src='https://img.shields.io/badge/Sun-6-333?style=flat-square' />
 </div>
 
 ---
