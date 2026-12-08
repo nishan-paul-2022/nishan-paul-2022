@@ -3,7 +3,7 @@
 ```
 I'm a cybersecurity researcher and engineer working at the convergence of agentic AI and security — teaching autonomous agents to attack, defend, and harden real systems.
 
-I'm pursuing my MSc in Information & Cyber Security at the University of Dhaka (CGPA 3.88/4.00), and I'm a 𝘗𝘩𝘋 𝘢𝘴𝘱𝘪𝘳𝘢𝘯𝘵 — research is the center of everything I do.
+I'm pursuing my MSc in Information & Cyber Security at the University of Dhaka, and research is the center of everything I do.
 
 ────────────────────
 
@@ -20,9 +20,8 @@ I'm building an LLM-based agent for autonomous black-box penetration testing —
 —  𝘙𝘦𝘥𝘎𝘳𝘪𝘥 — the agentic red-team framework at the core of my thesis
 —  𝘙𝘦𝘥𝘎𝘳𝘪𝘥 𝘌𝘷𝘢𝘭 — a platform for reproducible benchmarking of pentesting agents
 —  𝘙𝘦𝘥𝘎𝘳𝘪𝘥 𝘓𝘢𝘣 — vulnerable-by-design targets for controlled evaluation
-—  𝘉𝘭𝘶𝘦𝘎𝘳𝘪𝘥 — the agentic blue-team counterpart
 
-Alongside these: ongoing work on agentic honeypot cyber-deception, explainable security intelligence, agentic-AI to legacy-SOC interoperability, and evasion-aware malicious-archive detection.
+Alongside these: 𝘉𝘭𝘶𝘦𝘎𝘳𝘪𝘥, the agentic blue-team counterpart, plus ongoing work on agentic honeypot cyber-deception, explainable security intelligence, agentic-AI to legacy-SOC interoperability, and evasion-aware malicious-archive detection.
 
 ────────────────────
 
