@@ -1,8 +1,4 @@
-# LinkedIn Profile Content
-
-**Contents:** [University of Dhaka](#1-university-of-dhaka) · [CUET](#2-chittagong-university-of-engineering-and-technology-cuet) · [Notre Dame College](#3-notre-dame-college) · [School](#4-motijheel-government-boys-high-school) · [Checklist](#5-before-publishing)
-
----
+> # LinkedIn Profile Content
 
 ## 1. University of Dhaka
 
