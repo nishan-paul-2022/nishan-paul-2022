@@ -1,3 +1,5 @@
+<img align="right" width="44" src="assets/showreel.svg" alt="KAI app showcase" />
+
 <div align="center">
 
   <a href="https://kaiofficial.xyz" target="_blank" rel="noopener noreferrer">
