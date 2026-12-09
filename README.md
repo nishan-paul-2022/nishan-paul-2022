@@ -74,18 +74,18 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 
 ---
 
-## 🛡️ The KAI Brand
+## 🛡️ Our Brand
 
 <div align="center">
   <a href="https://kaiofficial.xyz" target="_blank" rel="noopener noreferrer">
-    <img src="images/logo-kai-engine.svg" width="100%" alt="KAI — autonomous offensive-security engine" />
+    <img src="images/logo-banner.svg" width="100%" alt="KAI" />
   </a>
-  <h3><i>“KAI builds AI-powered, open-source systems to orchestrate autonomous defense and eliminate threats across the cyber domain.”</i></h3>
+  <h3><i>“KAI builds LLM-based agentic cybersecurity — teams of autonomous agents that break in like a red team and hold the line like a blue team, securing the cyber domain end to end.”</i></h3>
 </div>
 
 <br/>
 
-## 🌌 The KAI Ecosystem
+## 🌌 KAI Ecosystem
 
 > *Live products running in production — every live link verified **HTTP 200** (2026-12-08) — alongside research & security tooling across the ecosystem.*
 
