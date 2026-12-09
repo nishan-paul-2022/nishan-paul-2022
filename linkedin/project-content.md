@@ -21,7 +21,7 @@ The KAI hub (kaiofficial.xyz) is the home of the ecosystem — a premium, instal
 🔗 Live: https://kaiofficial.xyz
 ```
 
-![KAI walkthrough](images/kai.gif)
+![KAI walkthrough](../images/brand-01-kai.gif)
 
 ---
 
@@ -47,7 +47,7 @@ Built to answer a hard research question: how good is an AI agent at breaking in
 🔗 Live: https://redgrid-eval.kaiofficial.xyz
 ```
 
-![RedGrid Eval walkthrough](images/redgrid-eval.gif)
+![RedGrid Eval walkthrough](../images/brand-03-redgrid-eval.gif)
 
 ---
 
@@ -72,7 +72,7 @@ Built as a monorepo with Next.js 16, NestJS 11, and Tailwind CSS v4, it delivers
 🔗 Live: https://barcody.kaiofficial.xyz
 ```
 
-![Barcody walkthrough](images/barcody.gif)
+![Barcody walkthrough](../images/brand-04-barcody.gif)
 
 ---
 
@@ -97,7 +97,7 @@ Built with Next.js, Playwright, and Tailwind CSS v4, it offers a real-time side-
 🔗 Live: https://markify.kaiofficial.xyz
 ```
 
-![Markify walkthrough](images/markify.gif)
+![Markify walkthrough](../images/brand-06-markify.gif)
 
 ---
 
@@ -122,4 +122,4 @@ No accounts, no server storage — files flow end-to-end between devices. Built 
 🔗 Live: https://flick.kaiofficial.xyz
 ```
 
-![Flick walkthrough](images/flick.gif)
+![Flick walkthrough](../images/brand-05-flick.gif)

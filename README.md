@@ -1,9 +1,9 @@
-<img align="right" width="32" src="assets/showreel.svg" alt="KAI app showcase" />
+<img align="right" width="32" src="images/logo-brand.svg" alt="KAI app showcase" />
 
 <div align="center">
 
   <a href="https://kaiofficial.xyz" target="_blank" rel="noopener noreferrer">
-    <img src="assets/logo-company.svg" alt="KAI Logo" width="200" />
+    <img src="images/logo-company.svg" alt="KAI Logo" width="200" />
   </a>
 
   # 🦇 Nishan Paul
@@ -112,7 +112,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
     <tr>
       <td width="33%" align="center" style="padding: 20px; border: 1px solid #30363d; border-radius: 10px;">
         <a href="https://github.com/nishan-paul-2022/kai-web"><b>🧠 KAI</b></a>
-        <br /><img src="linkedin/images/kai.gif" width="100%" alt="KAI walkthrough" />
+        <br /><img src="images/brand-01-kai.gif" width="100%" alt="KAI walkthrough" />
         <p><b>Brand Hub &amp; Platform</b><br /><i>The home of the KAI ecosystem —<br />a premium PWA.</i></p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
@@ -124,7 +124,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
       </td>
       <td width="33%" align="center" style="padding: 20px; border: 1px solid #30363d; border-radius: 10px;">
         <a href="https://github.com/nishan-paul-2022/redgrid-agentic-red-team"><b>🤖 RedGrid</b></a>
-        <br /><img src="linkedin/images/redgrid.gif" width="100%" alt="RedGrid walkthrough" />
+        <br /><img src="images/brand-02-redgrid.gif" width="100%" alt="RedGrid walkthrough" />
         <p><b>Agentic Red Team</b><br /><i>LLM agent for autonomous<br />black-box penetration testing.</i></p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -136,7 +136,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
       </td>
       <td width="33%" align="center" style="padding: 20px; border: 1px solid #30363d; border-radius: 10px;">
         <a href="https://github.com/nishan-paul-2022/redgrid-eval-an-evaluation-platform-for-pentesting-agent"><b>📊 RedGrid Eval</b></a>
-        <br /><img src="linkedin/images/redgrid-eval.gif" width="100%" alt="RedGrid Eval walkthrough" />
+        <br /><img src="images/brand-03-redgrid-eval.gif" width="100%" alt="RedGrid Eval walkthrough" />
         <p><b>Agent Evaluation Platform</b><br /><i>Benchmarking harness<br />for pentesting agents.</i></p>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
         <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain" />
@@ -150,7 +150,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
     <tr>
       <td width="33%" align="center" style="padding: 20px; border: 1px solid #30363d; border-radius: 10px;">
         <a href="https://github.com/nishan-paul-2022/barcody-barcode-scanner-for-anything"><b>🏷️ Barcody</b></a>
-        <br /><img src="linkedin/images/barcody.gif" width="100%" alt="Barcody walkthrough" />
+        <br /><img src="images/brand-04-barcody.gif" width="100%" alt="Barcody walkthrough" />
         <p><b>Universal Barcode Intelligence</b><br /><i>Cross-platform scanning suite<br />with real-time sync.</i></p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
         <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
@@ -162,7 +162,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
       </td>
       <td width="33%" align="center" style="padding: 20px; border: 1px solid #30363d; border-radius: 10px;">
         <a href="https://github.com/nishan-paul-2022/flick-p2p-file-sharing"><b>⚡ Flick</b></a>
-        <br /><img src="linkedin/images/flick.gif" width="100%" alt="Flick walkthrough" />
+        <br /><img src="images/brand-05-flick.gif" width="100%" alt="Flick walkthrough" />
         <p><b>Instant P2P File Sharing</b><br /><i>Direct WebRTC transfers<br />with zero server storage.</i></p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
         <img src="https://img.shields.io/badge/PeerJS-D32F2F?style=flat-square&logo=webrtc" />
@@ -174,7 +174,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
       </td>
       <td width="33%" align="center" style="padding: 20px; border: 1px solid #30363d; border-radius: 10px;">
         <a href="https://github.com/nishan-paul-2022/markify-md-to-pdf-converter"><b>📄 Markify</b></a>
-        <br /><img src="linkedin/images/markify.gif" width="100%" alt="Markify walkthrough" />
+        <br /><img src="images/brand-06-markify.gif" width="100%" alt="Markify walkthrough" />
         <p><b>Markdown → PDF Suite</b><br /><i>High-fidelity PDF generation<br />with Mermaid support.</i></p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
         <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />

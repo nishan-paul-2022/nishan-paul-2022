@@ -2,7 +2,7 @@
 
 ## 1. University of Dhaka
 
-![Curzon Hall, University of Dhaka](images/04-du.jpg)
+![Curzon Hall, University of Dhaka](../images/edu-04-du.jpg)
 
 | Field | Entry |
 |---|---|
@@ -42,7 +42,7 @@ Can an AI agent break into a system it knows nothing about? We're exploring that
 
 ## 2. Chittagong University of Engineering and Technology (CUET)
 
-![CUET Campus Entrance](images/03-cuet.jpg)
+![CUET Campus Entrance](../images/edu-03-cuet.jpg)
 
 | Field | Entry |
 |---|---|
@@ -72,7 +72,7 @@ Algorithms, data structures, problem-solving and teamwork under pressure.
 
 ## 3. Notre Dame College
 
-![Main Gate, Notre Dame College](images/02-ndc.jpg)
+![Main Gate, Notre Dame College](../images/edu-02-ndc.jpg)
 
 | Field | Entry |
 |---|---|
@@ -101,7 +101,7 @@ A love for logical thinking and a strong problem-solving foundation that led me 
 
 ## 4. Motijheel Government Boys' High School
 
-![School Building, Motijheel Government Boys' High School](images/01-mgbh.png)
+![School Building, Motijheel Government Boys' High School](../images/edu-01-mgbh.png)
 
 | Field | Entry |
 |---|---|
