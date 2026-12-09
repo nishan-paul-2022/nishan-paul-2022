@@ -1,4 +1,4 @@
-> # LinkedIn Projects Content
+> # LinkedIn Project
 
 ## 1. KAI
 

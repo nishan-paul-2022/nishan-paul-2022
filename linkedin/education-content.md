@@ -1,4 +1,4 @@
-> # LinkedIn Profile Content
+ > # LinkedIn Education
 
 ## 1. University of Dhaka
 
@@ -6,7 +6,9 @@
 
 | Field | Entry |
 |---|---|
-| Degree | Professional Master's in Information and Cyber Security |
+| Degree | MSc in Cybersecurity |
+| Field of study | Information and Cyber Security |
+| Dates | Sep 2025 – Feb 2027 |
 | Grade | 3.88 / 4.00 |
 | Activities and societies | National Cyber Drill: ranked 39th of 91 teams (first-time participation) |
 
@@ -32,28 +34,28 @@ Can an AI agent break into a system it knows nothing about? We're exploring that
 
 **Media**
 
-| Title | Description |
+| Field | Entry |
 |---|---|
-| OpenStack Private Cloud Security Lab | Deployment, access management, tenant isolation and hardening, with key results. |
-| National Cyber Drill certificate | Ranked 39th of 91 teams. |
-| Curzon Hall, University of Dhaka (optional) | The iconic red-brick landmark of the University of Dhaka, where I am pursuing my Professional Master's in Information and Cyber Security. |
+| Title | Curzon Hall, University of Dhaka |
+| Description | The iconic red-brick landmark of the University of Dhaka. |
 
 ---
 
-## 2. Chittagong University of Engineering and Technology (CUET)
+## 2. Chittagong University of Engineering & Technology (CUET)
 
 ![CUET Campus Entrance](../images/edu-03-cuet.jpg)
 
 | Field | Entry |
 |---|---|
-| Degree | Bachelor of Science (BSc) |
+| Degree | BSc in CSE |
 | Field of study | Computer Science and Engineering |
-| Dates | [start year] to [end year] |
-| Activities and societies | Competitive Programming (team CUET_iron_bat), Inter-University Programming Contests (IUPC), ICPC Dhaka Regional, CUET Career Club, IoT Workshop (ASRRO/Planeter) |
+| Dates | Feb 2017 – May 2025 |
+| Grade | 2.81 / 4.00 |
+| Activities and societies | Competitive Programming, Inter-University Programming Contests (IUPC), ICPC Dhaka Regional, CUET Career Club, IoT Workshop (ASRRO/Planeter), Magnet Axiom Digital Forensic Workshop (ICT/Contessa) |
 
 **Description**
 ```
-Competed in programming contests during my undergraduate studies, including as part of team CUET_iron_bat.
+Competed in programming contests during my undergraduate studies.
 
 𝗛𝗜𝗚𝗛𝗟𝗜𝗚𝗛𝗧𝗦
 • 2nd Position: Competitive Programming 2019, CUET Career Club
@@ -61,12 +63,18 @@ Competed in programming contests during my undergraduate studies, including as p
 • Participant: International Collegiate Programming Contest (ICPC) Dhaka Regional Online Preliminary, 2017
 • Participant: CUET CSE FEST Inter-University Programming Contest, 2017
 • Workshop: Hands-on Internet of Things (IoT), 2017
+• Workshop: Foundations in Digital Forensic with Magnet Axiom, 2019
 
 𝗙𝗢𝗨𝗡𝗗𝗔𝗧𝗜𝗢𝗡
 Algorithms, data structures, problem-solving and teamwork under pressure.
 ```
 
-**Media:** contest certificates. Optional photo: *CUET Campus Entrance*, "The entrance landmark of Chittagong University of Engineering and Technology, where my undergraduate journey took place."
+**Media**
+
+| Field | Entry |
+|---|---|
+| Title | CUET Campus Entrance |
+| Description | The entrance landmark of Chittagong University of Engineering and Technology. |
 
 ---
 
@@ -78,8 +86,8 @@ Algorithms, data structures, problem-solving and teamwork under pressure.
 |---|---|
 | Degree | Higher Secondary Certificate (HSC) |
 | Field of study | Science |
-| Dates | [start year] to [end year] |
-| Grade (optional) | [GPA] / 5.00 |
+| Dates | Jun 2014 – Jun 2016 |
+| Grade | 5.00 / 5.00 |
 
 **Description**
 ```
@@ -95,7 +103,12 @@ Physics, Chemistry, Mathematics and Biology
 A love for logical thinking and a strong problem-solving foundation that led me to Computer Science and Engineering.
 ```
 
-**Media:** *Main Gate, Notre Dame College*, "The gate to one of my favourite chapters. Here I learned a lot, enjoyed every bit of it, and discovered how rewarding mathematics can be."
+**Media**
+
+| Field | Entry |
+|---|---|
+| Title | Main Gate, Notre Dame College |
+| Description | The gate to one of my favourite chapters. Here I learned a lot, enjoyed every bit of it, and discovered how rewarding mathematics can be. |
 
 ---
 
@@ -107,8 +120,8 @@ A love for logical thinking and a strong problem-solving foundation that led me 
 |---|---|
 | Degree | Secondary School Certificate (SSC) |
 | Field of study | Science |
-| Dates | 2004 to 2014 |
-| Grade (optional) | [GPA] / 5.00 |
+| Dates | Jan 2004 – Jan 2014 |
+| Grade | 5.00 / 5.00 |
 
 **Description**
 ```
@@ -121,15 +134,9 @@ This is where I got my basics in Physics, Chemistry and Mathematics. Those funda
 Some of the best things I gained here were outside the textbooks. I found my best friend circle, and with them, ten years of memories I truly value.
 ```
 
-**Media:** *School Building, Motijheel Government Boys' High School*, "The campus where my journey began, from 2004 to 2014, alongside my best friends."
+**Media**
 
----
-
-## 5. Before Publishing
-
-- [ ] Fill every [bracketed] item or leave that field empty
-- [ ] Confirm the official degree names
-- [ ] Keep only lab work you did yourself
-- [ ] Get supervisor and team approval before sharing thesis details
-- [ ] Remove IDs, passwords, IP addresses and private details from media
-- [ ] Use only photos you are allowed to use
+| Field | Entry |
+|---|---|
+| Title | School Building, Motijheel Government Boys' High School |
+| Description | The campus where my journey began, from 2004 to 2014, alongside my best friends. |

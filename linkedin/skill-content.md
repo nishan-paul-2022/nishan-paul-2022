@@ -1,4 +1,4 @@
-> # LinkedIn Skills
+> # LinkedIn Skill
 
 - Artificial Intelligence (AI)
 - Cybersecurity
