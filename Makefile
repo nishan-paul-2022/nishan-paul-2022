@@ -35,18 +35,18 @@ pull:
 push:
 	@test -f $(DATAFILE) || { echo "No $(DATAFILE) — run 'make pull' first."; exit 1; }
 	@apply() { \
-	  acct="$$1"; env="$$2"; \
+	  acct="$$1"; tok="$$2"; \
 	  echo ">> pushing to $$acct $(if $(DRYRUN),(dry run),)"; \
 	  python3 -c 'import csv,sys;[print("\t".join([r["repo"],r.get("description") or "",r.get("topics") or ""])) for r in csv.DictReader(open(sys.argv[1]))]' "$(DATAFILE)" | \
 	  while IFS=$$'\t' read -r repo desc topics; do \
 	    [ -z "$$repo" ] && continue; \
 	    echo "  - $$acct/$$repo"; \
-	    $(RUN) $$env $(GH) repo edit "$$acct/$$repo" --description "$$desc"; \
+	    $(RUN) env $$tok $(GH) repo edit "$$acct/$$repo" --description "$$desc"; \
 	    if [ -z "$$topics" ]; then \
-	      $(RUN) bash -c "echo '{\"names\":[]}' | $$env $(GH) api --method PUT 'repos/$$acct/$$repo/topics' --input -"; \
+	      echo '{"names":[]}' | $(RUN) env $$tok $(GH) api --method PUT "repos/$$acct/$$repo/topics" --input -; \
 	    else \
 	      args=(); for t in $$topics; do args+=(-f "names[]=$$t"); done; \
-	      $(RUN) $$env $(GH) api --method PUT "repos/$$acct/$$repo/topics" "$${args[@]}"; \
+	      $(RUN) env $$tok $(GH) api --method PUT "repos/$$acct/$$repo/topics" "$${args[@]}"; \
 	    fi; \
 	  done; \
 	}; \
