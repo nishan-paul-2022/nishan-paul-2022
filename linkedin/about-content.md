@@ -27,7 +27,7 @@ Alongside these: 𝘉𝘭𝘶𝘦𝘎𝘳𝘪𝘥, the agentic blue-team counter
 
 𝗕𝗲𝘆𝗼𝗻𝗱 𝗿𝗲𝘀𝗲𝗮𝗿𝗰𝗵, 𝗜 𝘀𝗵𝗶𝗽
 
-My research stays grounded in real, running systems. Under my open-source brand 𝘒𝘈𝘐 (kaiofficial.xyz), I design and deploy production software across web, mobile, desktop, and cross-platform — including live apps such as RedGrid, Barcody, Flick, and Markify.
+My research stays grounded in real, running systems. Under my open-source brand ❤️ 𝘒𝘈𝘐 (kaiofficial.xyz), I design and deploy production software across web, mobile, desktop, and cross-platform — including live apps such as RedGrid, Barcody, Flick, and Markify.
 
 ────────────────────
 
