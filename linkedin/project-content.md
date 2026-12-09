@@ -25,7 +25,31 @@ The KAI hub (kaiofficial.xyz) is the home of the ecosystem — a premium, instal
 
 ---
 
-## 2. RedGrid Eval
+## 2. RedGrid
+
+| Field | Entry |
+|---|---|
+| Project name | **RedGrid — Agentic Red Team for Autonomous Pentesting** |
+
+**Description**
+```
+🤖 RedGrid is an LLM-based agentic framework for autonomous black-box penetration testing — the core of my MSc thesis and the KAI ecosystem.
+
+It drives a multi-agent system that reasons and executes across long-horizon attack chains — reconnaissance, exploitation, and privilege escalation — against targets it knows nothing about in advance. Built with Next.js and TypeScript and fully containerized with Docker, it turns the research question "can an AI agent break into a system it has never seen?" into a running system.
+
+• Autonomous black-box penetration testing over long-horizon attack chains
+• Multi-agent orchestration for recon, exploitation and privilege escalation
+• Next.js + TypeScript control surface, fully containerized with Docker
+• The offensive half of the RedGrid research line (paired with RedGrid Eval)
+
+🔗 Live: https://redgrid.kaiofficial.xyz
+```
+
+![RedGrid walkthrough](../images/brand-02-redgrid.gif)
+
+---
+
+## 3. RedGrid Eval
 
 | Field | Entry |
 |---|---|
@@ -51,7 +75,7 @@ Built to answer a hard research question: how good is an AI agent at breaking in
 
 ---
 
-## 3. Barcody
+## 4. Barcody
 
 | Field | Entry |
 |---|---|
@@ -76,7 +100,7 @@ Built as a monorepo with Next.js 16, NestJS 11, and Tailwind CSS v4, it delivers
 
 ---
 
-## 4. Markify
+## 5. Markify
 
 | Field | Entry |
 |---|---|
@@ -101,7 +125,7 @@ Built with Next.js, Playwright, and Tailwind CSS v4, it offers a real-time side-
 
 ---
 
-## 5. Flick
+## 6. Flick
 
 | Field | Entry |
 |---|---|
@@ -123,3 +147,74 @@ No accounts, no server storage — files flow end-to-end between devices. Built 
 ```
 
 ![Flick walkthrough](../images/brand-05-flick.gif)
+
+---
+
+## 7. Easy Fashion
+
+| Field | Entry |
+|---|---|
+| Project name | **Easy Fashion — Full-Stack E-Commerce Platform** |
+
+**Description**
+```
+🛍️ Easy Fashion is a full-stack fashion e-commerce platform — part of the KAI ecosystem.
+
+Built as a monorepo with Next.js, NestJS, Prisma, and PostgreSQL, it ships a complete commerce experience: a customer storefront, a separate administrative management dashboard, and a typed NestJS REST API — all orchestrated with Docker Compose and covered by Playwright end-to-end tests.
+
+• Customer storefront and admin management dashboard (separate Next.js apps)
+• Typed NestJS REST API with Prisma and PostgreSQL
+• Monorepo architecture, fully containerized with docker-compose
+• Playwright end-to-end tests with ESLint/Prettier quality gates
+
+🔗 Live: https://easy.kaiofficial.xyz  ·  Admin: https://admin-easy.kaiofficial.xyz
+```
+
+![Easy Fashion walkthrough](../images/brand-07-easyfashion.gif)
+
+---
+
+## 8. PaperHunter
+
+| Field | Entry |
+|---|---|
+| Project name | **PaperHunter — Evidence-Grounded Research Paper Discovery** |
+
+**Description**
+```
+🔎 PaperHunter is an evidence-grounded research-paper discovery engine — part of the KAI ecosystem.
+
+It searches DBLP for relevant computer-science literature, filters results against research-specific criteria, and extracts structured publication metadata into a local database — turning a vague research direction into a ranked, evidence-backed reading list. Built in Python with embeddings and sentence-transformers for semantic search.
+
+• Automated DBLP discovery with semantic search (sentence-transformers)
+• Research-specific filtering and structured metadata extraction
+• Local knowledge base of papers and venues
+• Reproducible, Make-driven Python pipeline
+
+🔗 Source: https://github.com/nishan-paul-2022/paperhunter-research-paper-discovery
+```
+
+![PaperHunter](../images/brand-09-paperhunter.gif)
+
+---
+
+## 9. National Cyber Drill 2026
+
+| Field | Entry |
+|---|---|
+| Project name | **National Cyber Drill 2026 — CTF (Team SAYFSEC)** |
+
+**Description**
+```
+🛡️ National Cyber Drill 2026 is a national Capture-the-Flag competition organized by BGD e-GOV CIRT, where I competed with Team SAYFSEC representing the University of Dhaka.
+
+We ranked 39th of 91 teams, solving 45 of 55 challenges for 5,000 points across 8 categories: Reverse Engineering, Digital Forensics, Web, OSINT, Cryptography, Digital Signatures, Networking, and Email Security. The repository holds fully reproducible problem/solution pairs inside a self-contained CLI Kali Docker lab (96 tools, one image).
+
+• Ranked 39 / 91 teams · 45 / 55 challenges solved · 5,000 points
+• 8 CTF categories — forensics, web, crypto, reversing, OSINT, network, email
+• Reproducible writeups in a self-contained Kali Docker lab (96 tools)
+
+🔗 Repository: https://github.com/nishan-paul-2022/hackathon-national-cyber-drill-2026
+```
+
+![National Cyber Drill walkthrough](../images/brand-08-ncd.gif)

@@ -34,7 +34,7 @@
   <p align="center">
     <img src="https://img.shields.io/badge/Repositories-43-6e40c9?style=flat-square&logo=github&logoColor=white" alt="Repos" />
     <img src="https://img.shields.io/badge/Commits-10,000+-a371f7?style=flat-square&logo=git&logoColor=white" alt="Commits" />
-    <img src="https://img.shields.io/badge/Live_KAI_Apps-6-00F07C?style=flat-square&logo=vercel&logoColor=black" alt="Live Apps" />
+    <img src="https://img.shields.io/badge/Live_KAI_Apps-7-00F07C?style=flat-square&logo=vercel&logoColor=black" alt="Live Apps" />
     <img src="https://img.shields.io/badge/Coding_Streak-340+_days-f85149?style=flat-square&logo=hotjar&logoColor=white" alt="Streak" />
   </p>
 
@@ -92,9 +92,9 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 
 <br/>
 
-## 🌌 The KAI Ecosystem — Live Now
+## 🌌 The KAI Ecosystem
 
-> *Six products deployed and running in production. Every link below was reachable and returning **HTTP 200** at last verification (2026-12-08).*
+> *Live products running in production — every live link verified **HTTP 200** (2026-12-08) — alongside research & security tooling across the ecosystem.*
 
 <div align="center">
   <img src="https://img.shields.io/badge/kaiofficial.xyz-LIVE-00F07C?style=flat-square&logo=statuspage&logoColor=black" />
@@ -103,6 +103,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
   <img src="https://img.shields.io/badge/barcody-LIVE-00F07C?style=flat-square&logo=statuspage&logoColor=black" />
   <img src="https://img.shields.io/badge/flick-LIVE-00F07C?style=flat-square&logo=statuspage&logoColor=black" />
   <img src="https://img.shields.io/badge/markify-LIVE-00F07C?style=flat-square&logo=statuspage&logoColor=black" />
+  <img src="https://img.shields.io/badge/easy-LIVE-00F07C?style=flat-square&logo=statuspage&logoColor=black" />
 </div>
 
 <br/>
@@ -182,6 +183,44 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
         <br /><br />
         <a href="https://markify.kaiofficial.xyz" target="_blank" rel="noopener noreferrer">
           <img src="https://img.shields.io/badge/markify.kaiofficial.xyz-🚀-00F07C?style=for-the-badge" height="25" alt="Live" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="33%" align="center" style="padding: 20px; border: 1px solid #30363d; border-radius: 10px;">
+        <a href="https://github.com/nishan-paul-2022/easyfashion-e-commerce-web-app"><b>🛍️ Easy Fashion</b></a>
+        <br /><img src="images/brand-07-easyfashion.gif" width="100%" alt="Easy Fashion walkthrough" />
+        <p><b>Full-Stack E-Commerce</b><br /><i>Storefront, admin dashboard<br />&amp; NestJS API.</i></p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <br /><br />
+        <a href="https://easy.kaiofficial.xyz" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.shields.io/badge/easy.kaiofficial.xyz-🚀-00F07C?style=for-the-badge" height="25" alt="Live" />
+        </a>
+      </td>
+      <td width="33%" align="center" style="padding: 20px; border: 1px solid #30363d; border-radius: 10px;">
+        <a href="https://github.com/nishan-paul-2022/paperhunter-research-paper-discovery"><b>🔎 PaperHunter</b></a>
+        <br /><img src="images/brand-09-paperhunter.gif" width="100%" alt="PaperHunter" />
+        <p><b>Research Paper Discovery</b><br /><i>Evidence-grounded DBLP<br />search at scale.</i></p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/NLP-8E44AD?style=flat-square" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+        <br /><br />
+        <a href="https://github.com/nishan-paul-2022/paperhunter-research-paper-discovery" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.shields.io/badge/View_Source-↗-6e40c9?style=for-the-badge" height="25" alt="Source" />
+        </a>
+      </td>
+      <td width="33%" align="center" style="padding: 20px; border: 1px solid #30363d; border-radius: 10px;">
+        <a href="https://github.com/nishan-paul-2022/hackathon-national-cyber-drill-2026"><b>🛡️ National Cyber Drill</b></a>
+        <br /><img src="images/brand-08-ncd.gif" width="100%" alt="National Cyber Drill walkthrough" />
+        <p><b>CTF · Team SAYFSEC</b><br /><i>Ranked 39/91 ·<br />45/55 solved.</i></p>
+        <img src="https://img.shields.io/badge/CTF-000000?style=flat-square&logo=hackthebox&logoColor=white" />
+        <img src="https://img.shields.io/badge/Forensics-444?style=flat-square" />
+        <img src="https://img.shields.io/badge/Pwn-C0392B?style=flat-square" />
+        <br /><br />
+        <a href="https://github.com/nishan-paul-2022/hackathon-national-cyber-drill-2026" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.shields.io/badge/Writeups-↗-f85149?style=for-the-badge" height="25" alt="Writeups" />
         </a>
       </td>
     </tr>
@@ -500,7 +539,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 | Repository | Focus | Commits |
 | :--- | :--- | :---: |
 | 🎬 [media-ai-celebrity-ad-platform](https://github.com/nishan-paul-2022/media-ai-celebrity-ad-platform) | Microservice ad platform (Next.js · Flutter · Kong) | `1,583` |
-| 🛍️ [interview-easy-fashion-limited](https://github.com/nishan-paul-2022/interview-easy-fashion-limited) | Full-stack e-commerce (Next.js · NestJS) · **LIVE** | `337` |
+| 🛍️ [easyfashion-e-commerce-web-app](https://github.com/nishan-paul-2022/easyfashion-e-commerce-web-app) | Full-stack e-commerce (Next.js · NestJS) · **LIVE** | `337` |
 | 📱 [joblio-job-application-manager](https://github.com/nishan-paul-2022/joblio-job-application-manager) | Job-application tracker | `225` |
 | 🧲 [recrutar](https://github.com/nishan-paul-2022/recrutar) | Recruitment web platform | `58` |
 | 🌍 [column-simple-blogging-site](https://github.com/nishan-paul-2022/column-simple-blogging-site) | Blogging platform | `76` |
