@@ -9,6 +9,8 @@ TOKEN_B ?=
 REPOS_DIR ?= ..
 DATAFILE  ?= assets/repos.csv
 GH        ?= gh
+GIT_NAME  ?= nishan.paul.hello@gmail.com
+GIT_EMAIL ?= nishan.paul.hello@gmail.com
 RUN        = $(if $(DRYRUN),echo,)
 
 REPOS = $(shell find "$(REPOS_DIR)" -maxdepth 1 -mindepth 1 -type d -exec test -e '{}/.git' \; -print | xargs -n1 basename | sort)
@@ -18,7 +20,7 @@ REPOS = $(shell find "$(REPOS_DIR)" -maxdepth 1 -mindepth 1 -type d -exec test -
 help:
 	@echo "  make pull                        Pull desc+topics for Documents/ repos from $(ACCT_A) -> $(DATAFILE)"
 	@echo "  make push                        Push CHANGED rows of $(DATAFILE) to BOTH accounts"
-	@echo "  make create NEW=name              Create an empty PRIVATE repo on both accounts + add a blank CSV row"
+	@echo "  make create NEW=name              Create an empty PRIVATE repo on both accounts + local folder + blank CSV row"
 	@echo "  make rename OLD=old NEW=new      Rename a repo on both accounts + local folder + remotes + CSV"
 
 pull:
@@ -66,10 +68,18 @@ push:
 create:
 	@test -n "$(NEW)" || { echo "usage: make create NEW=repo-name"; exit 1; }
 	@echo ">> create $(NEW) (private) on both accounts $(if $(DRYRUN),(dry run),)"
-	@$(RUN) $(GH) repo create "$(ACCT_A)/$(NEW)" --private
-	@$(RUN) env GH_TOKEN=$(TOKEN_B) $(GH) repo create "$(ACCT_B)/$(NEW)" --private
+	@$(RUN) $(GH) repo create "$(ACCT_A)/$(NEW)" --private || true
+	@$(RUN) env GH_TOKEN=$(TOKEN_B) $(GH) repo create "$(ACCT_B)/$(NEW)" --private || true
+	@echo ">> set up local repo at $(REPOS_DIR)/$(NEW)"
+	@$(RUN) git init -b main "$(REPOS_DIR)/$(NEW)"
+	@$(RUN) git -C "$(REPOS_DIR)/$(NEW)" config user.name "$(GIT_NAME)"
+	@$(RUN) git -C "$(REPOS_DIR)/$(NEW)" config user.email "$(GIT_EMAIL)"
+	@$(RUN) git -C "$(REPOS_DIR)/$(NEW)" remote add origin "git@github.com:$(ACCT_A)/$(NEW).git" 2>/dev/null || $(RUN) git -C "$(REPOS_DIR)/$(NEW)" remote set-url origin "git@github.com:$(ACCT_A)/$(NEW).git"
+	@$(RUN) git -C "$(REPOS_DIR)/$(NEW)" config --unset-all remote.origin.pushurl 2>/dev/null || true
+	@$(RUN) git -C "$(REPOS_DIR)/$(NEW)" remote set-url --add --push origin "git@github.com:$(ACCT_A)/$(NEW).git"
+	@$(RUN) git -C "$(REPOS_DIR)/$(NEW)" remote set-url --add --push origin "https://x-access-token:$(TOKEN_B)@github.com/$(ACCT_B)/$(NEW).git"
 	@grep -q "^$(NEW)," "$(DATAFILE)" 2>/dev/null || $(RUN) python3 -c 'import csv,sys; csv.writer(open(sys.argv[1],"a",newline="")).writerow([sys.argv[2],"",""])' "$(DATAFILE)" "$(NEW)"
-	@echo ">> done (fill $(NEW) desc/topics in $(DATAFILE), then: make push)"
+	@echo ">> done (cd $(REPOS_DIR)/$(NEW) & add files; fill $(NEW) desc/topics in $(DATAFILE), then: make push)"
 
 rename:
 	@test -n "$(OLD)" -a -n "$(NEW)" || { echo "usage: make rename OLD=old-name NEW=new-name"; exit 1; }
