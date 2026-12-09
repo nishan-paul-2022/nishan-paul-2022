@@ -9,15 +9,16 @@ TOKEN_B ?=
 REPOS_DIR ?= ..
 DATAFILE  ?= assets/repos.csv
 GH        ?= gh
-RUN        = $(if $(DRYRUN),echo DRY>,)
+RUN        = $(if $(DRYRUN),echo,)
 
 REPOS = $(shell find "$(REPOS_DIR)" -maxdepth 1 -mindepth 1 -type d -exec test -e '{}/.git' \; -print | xargs -n1 basename | sort)
 
-.PHONY: help pull push
+.PHONY: help pull push-a push-b
 
 help:
 	@echo "  make pull           Pull desc+topics for Documents/ repos from $(ACCT_A) -> $(DATAFILE)"
-	@echo "  make push           Apply $(DATAFILE) to BOTH accounts"
+	@echo "  make push-a         Apply $(DATAFILE) to account A ($(ACCT_A))"
+	@echo "  make push-b         Apply $(DATAFILE) to account B ($(ACCT_B))"
 
 pull:
 	@mkdir -p $(dir $(DATAFILE))
@@ -32,10 +33,9 @@ pull:
 	done
 	@echo ">> wrote $$(($$(wc -l < $(DATAFILE))-1)) repos"
 
-push:
+define APPLY
 	@test -f $(DATAFILE) || { echo "No $(DATAFILE) — run 'make pull' first."; exit 1; }
-	@apply() { \
-	  acct="$$1"; tok="$$2"; \
+	@acct="$(1)"; tok="$(2)"; \
 	  echo ">> pushing to $$acct $(if $(DRYRUN),(dry run),)"; \
 	  python3 -c 'import csv,sys;[print("\t".join([r["repo"],r.get("description") or "",r.get("topics") or ""])) for r in csv.DictReader(open(sys.argv[1]))]' "$(DATAFILE)" | \
 	  while IFS=$$'\t' read -r repo desc topics; do \
@@ -48,7 +48,11 @@ push:
 	      args=(); for t in $$topics; do args+=(-f "names[]=$$t"); done; \
 	      $(RUN) env $$tok $(GH) api --method PUT "repos/$$acct/$$repo/topics" "$${args[@]}"; \
 	    fi; \
-	  done; \
-	}; \
-	apply "$(ACCT_A)" ""; \
-	apply "$(ACCT_B)" "GH_TOKEN=$(TOKEN_B)"
+	  done
+endef
+
+push-a:
+	$(call APPLY,$(ACCT_A),)
+
+push-b:
+	$(call APPLY,$(ACCT_B),GH_TOKEN=$(TOKEN_B))
