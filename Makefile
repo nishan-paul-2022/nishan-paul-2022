@@ -13,11 +13,12 @@ RUN        = $(if $(DRYRUN),echo,)
 
 REPOS = $(shell find "$(REPOS_DIR)" -maxdepth 1 -mindepth 1 -type d -exec test -e '{}/.git' \; -print | xargs -n1 basename | sort)
 
-.PHONY: help pull push
+.PHONY: help pull push rename
 
 help:
-	@echo "  make pull           Pull desc+topics for Documents/ repos from $(ACCT_A) -> $(DATAFILE)"
-	@echo "  make push           Push CHANGED rows of $(DATAFILE) to BOTH accounts"
+	@echo "  make pull                        Pull desc+topics for Documents/ repos from $(ACCT_A) -> $(DATAFILE)"
+	@echo "  make push                        Push CHANGED rows of $(DATAFILE) to BOTH accounts"
+	@echo "  make rename OLD=old NEW=new      Rename a repo on both accounts + local folder + remotes + CSV"
 
 pull:
 	@mkdir -p $(dir $(DATAFILE))
@@ -60,3 +61,16 @@ endef
 push:
 	$(call APPLY,$(ACCT_A),)
 	$(call APPLY,$(ACCT_B),GH_TOKEN=$(TOKEN_B))
+
+rename:
+	@test -n "$(OLD)" -a -n "$(NEW)" || { echo "usage: make rename OLD=old-name NEW=new-name"; exit 1; }
+	@echo ">> rename $(OLD) -> $(NEW) $(if $(DRYRUN),(dry run),)"
+	@$(RUN) $(GH) repo rename "$(NEW)" -R "$(ACCT_A)/$(OLD)" --yes
+	@$(RUN) env GH_TOKEN=$(TOKEN_B) $(GH) repo rename "$(NEW)" -R "$(ACCT_B)/$(OLD)" --yes
+	@$(RUN) mv "$(REPOS_DIR)/$(OLD)" "$(REPOS_DIR)/$(NEW)"
+	@$(RUN) git -C "$(REPOS_DIR)/$(NEW)" remote set-url origin "git@github.com:$(ACCT_A)/$(NEW).git"
+	@$(RUN) git -C "$(REPOS_DIR)/$(NEW)" config --unset-all remote.origin.pushurl || true
+	@$(RUN) git -C "$(REPOS_DIR)/$(NEW)" remote set-url --add --push origin "git@github.com:$(ACCT_A)/$(NEW).git"
+	@$(RUN) git -C "$(REPOS_DIR)/$(NEW)" remote set-url --add --push origin "https://x-access-token:$(TOKEN_B)@github.com/$(ACCT_B)/$(NEW).git"
+	@$(RUN) sed -i "s/^$(OLD),/$(NEW),/" "$(DATAFILE)"
+	@echo ">> done (review, then: git add $(DATAFILE) && git commit)"
