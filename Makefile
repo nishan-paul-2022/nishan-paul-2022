@@ -13,11 +13,12 @@ RUN        = $(if $(DRYRUN),echo,)
 
 REPOS = $(shell find "$(REPOS_DIR)" -maxdepth 1 -mindepth 1 -type d -exec test -e '{}/.git' \; -print | xargs -n1 basename | sort)
 
-.PHONY: help pull push rename
+.PHONY: help pull push rename create
 
 help:
 	@echo "  make pull                        Pull desc+topics for Documents/ repos from $(ACCT_A) -> $(DATAFILE)"
 	@echo "  make push                        Push CHANGED rows of $(DATAFILE) to BOTH accounts"
+	@echo "  make create NEW=name              Create an empty PRIVATE repo on both accounts + add a blank CSV row"
 	@echo "  make rename OLD=old NEW=new      Rename a repo on both accounts + local folder + remotes + CSV"
 
 pull:
@@ -61,6 +62,14 @@ endef
 push:
 	$(call APPLY,$(ACCT_A),)
 	$(call APPLY,$(ACCT_B),GH_TOKEN=$(TOKEN_B))
+
+create:
+	@test -n "$(NEW)" || { echo "usage: make create NEW=repo-name"; exit 1; }
+	@echo ">> create $(NEW) (private) on both accounts $(if $(DRYRUN),(dry run),)"
+	@$(RUN) $(GH) repo create "$(ACCT_A)/$(NEW)" --private
+	@$(RUN) env GH_TOKEN=$(TOKEN_B) $(GH) repo create "$(ACCT_B)/$(NEW)" --private
+	@grep -q "^$(NEW)," "$(DATAFILE)" 2>/dev/null || $(RUN) python3 -c 'import csv,sys; csv.writer(open(sys.argv[1],"a",newline="")).writerow([sys.argv[2],"",""])' "$(DATAFILE)" "$(NEW)"
+	@echo ">> done (fill $(NEW) desc/topics in $(DATAFILE), then: make push)"
 
 rename:
 	@test -n "$(OLD)" -a -n "$(NEW)" || { echo "usage: make rename OLD=old-name NEW=new-name"; exit 1; }

@@ -6,7 +6,7 @@
     <img src="images/logo-company.svg" alt="KAI Logo" width="200" />
   </a>
 
-  # 🦇 Nishan Paul
+  # Nishan Paul
   ### **Fullstack AI | DevOps | Cybersecurity | Research**
 
   <a href="https://github.com/nishan-paul-2022" target="_blank" rel="noopener noreferrer">
