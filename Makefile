@@ -8,18 +8,16 @@ TOKEN_B ?=
 
 REPOS_DIR ?= ..
 DATAFILE  ?= assets/repos.csv
-STATE     ?= .state
 GH        ?= gh
 RUN        = $(if $(DRYRUN),echo,)
 
 REPOS = $(shell find "$(REPOS_DIR)" -maxdepth 1 -mindepth 1 -type d -exec test -e '{}/.git' \; -print | xargs -n1 basename | sort)
 
-.PHONY: help pull push-a push-b
+.PHONY: help pull push
 
 help:
 	@echo "  make pull           Pull desc+topics for Documents/ repos from $(ACCT_A) -> $(DATAFILE)"
-	@echo "  make push-a         Push CHANGED rows of $(DATAFILE) to account A ($(ACCT_A))"
-	@echo "  make push-b         Push CHANGED rows of $(DATAFILE) to account B ($(ACCT_B))"
+	@echo "  make push           Push CHANGED rows of $(DATAFILE) to BOTH accounts"
 
 pull:
 	@mkdir -p $(dir $(DATAFILE))
@@ -36,11 +34,13 @@ pull:
 
 define APPLY
 	@test -f $(DATAFILE) || { echo "No $(DATAFILE) — run 'make pull' first."; exit 1; }
-	@acct="$(1)"; tok="$(2)"; snap="$(STATE)/$(1).csv"; mkdir -p "$(STATE)"; \
-	  echo ">> pushing changed rows to $$acct $(if $(DRYRUN),(dry run),)"; \
+	@acct="$(1)"; tok="$(2)"; \
+	  echo ">> pushing rows changed since last commit to $$acct $(if $(DRYRUN),(dry run),)"; \
+	  base=$$(mktemp); git show "HEAD:$(DATAFILE)" > "$$base" 2>/dev/null || true; \
 	  tmp=$$(mktemp); \
-	  python3 -c 'import csv,sys,os; k=lambda r:(r.get("description") or "",r.get("topics") or ""); cur={r["repo"]:k(r) for r in csv.DictReader(open(sys.argv[1]))}; snap=({r["repo"]:k(r) for r in csv.DictReader(open(sys.argv[2]))} if os.path.exists(sys.argv[2]) else {}); [print("\t".join([r,v[0],v[1]])) for r,v in cur.items() if snap.get(r)!=v]' "$(DATAFILE)" "$$snap" > "$$tmp"; \
-	  if [ ! -s "$$tmp" ]; then echo "  (nothing changed)"; rm -f "$$tmp"; exit 0; fi; \
+	  python3 -c 'import csv,sys,os; k=lambda r:(r.get("description") or "",r.get("topics") or ""); cur={r["repo"]:k(r) for r in csv.DictReader(open(sys.argv[1]))}; base=({r["repo"]:k(r) for r in csv.DictReader(open(sys.argv[2]))} if os.path.getsize(sys.argv[2]) else {}); [print("\t".join([r,v[0],v[1]])) for r,v in cur.items() if base.get(r)!=v]' "$(DATAFILE)" "$$base" > "$$tmp"; \
+	  rm -f "$$base"; \
+	  if [ ! -s "$$tmp" ]; then echo "  (nothing changed since last commit)"; rm -f "$$tmp"; exit 0; fi; \
 	  fail=0; \
 	  while IFS=$$'\t' read -r repo desc topics; do \
 	    [ -z "$$repo" ] && continue; \
@@ -54,11 +54,9 @@ define APPLY
 	    fi; \
 	  done < "$$tmp"; \
 	  rm -f "$$tmp"; \
-	  if [ "$$fail" = 0 ]; then $(if $(DRYRUN),:,cp "$(DATAFILE)" "$$snap"); echo ">> done"; else echo "!! some pushes failed; snapshot not updated — rerun to retry"; exit 1; fi
+	  [ "$$fail" = 0 ] && echo ">> done (commit $(DATAFILE) to mark these as pushed)" || { echo "!! some pushes failed — rerun to retry"; exit 1; }
 endef
 
-push-a:
+push:
 	$(call APPLY,$(ACCT_A),)
-
-push-b:
 	$(call APPLY,$(ACCT_B),GH_TOKEN=$(TOKEN_B))
