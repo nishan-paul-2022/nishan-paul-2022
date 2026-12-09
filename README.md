@@ -611,3 +611,11 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
   <br />
   — <b>Batman Begins (2005)</b>
 </div>
+
+---
+
+## 🎓 Education — Through the Years
+
+<div align="center">
+  <img src="images/logo-education.svg" width="100%" alt="Education slideshow — Motijheel Govt. Boys' High School, Notre Dame College, CUET, University of Dhaka" />
+</div>
