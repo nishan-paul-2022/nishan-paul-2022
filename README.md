@@ -519,7 +519,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 
 </details>
 
-<details>
+<details open>
 <summary><b>🚀 KAI Products — Live Web Apps (4)</b></summary>
 <br />
 
@@ -532,7 +532,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 
 </details>
 
-<details>
+<details open>
 <summary><b>💼 Full-Stack &amp; Client Builds (10)</b></summary>
 <br />
 
@@ -551,7 +551,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 
 </details>
 
-<details>
+<details open>
 <summary><b>🧠 ML · Vision · Research Tooling (5)</b></summary>
 <br />
 
@@ -565,7 +565,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 
 </details>
 
-<details>
+<details open>
 <summary><b>🏆 DSA · Languages · Learning (10)</b></summary>
 <br />
 
@@ -584,7 +584,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 
 </details>
 
-<details>
+<details open>
 <summary><b>🏠 Profile &amp; Docs (2)</b></summary>
 <br />
 

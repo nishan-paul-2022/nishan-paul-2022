@@ -171,31 +171,7 @@ It searches DBLP for relevant computer-science literature, filters results again
 
 ---
 
-## 8. RedGrid
-
-| Field | Entry |
-|---|---|
-| Project name | **RedGrid — Agentic Red Team for Autonomous Pentesting** |
-
-**Description**
-```
-🤖 RedGrid is an LLM-based agentic framework for autonomous black-box penetration testing — the core of my MSc thesis and the KAI ecosystem.
-
-It drives a multi-agent system that reasons and executes across long-horizon attack chains — reconnaissance, exploitation, and privilege escalation — against targets it knows nothing about in advance. Built with Next.js and TypeScript and fully containerized with Docker, it turns the research question "can an AI agent break into a system it has never seen?" into a running system.
-
-• Autonomous black-box penetration testing over long-horizon attack chains
-• Multi-agent orchestration for recon, exploitation and privilege escalation
-• Next.js + TypeScript control surface, fully containerized with Docker
-• The offensive half of the RedGrid research line (paired with RedGrid Eval)
-
-🔗 Live: https://redgrid.kaiofficial.xyz
-```
-
-![RedGrid walkthrough](../images/brand-02-redgrid.gif)
-
----
-
-## 9. RedGrid Eval
+## 8. RedGrid Eval
 
 | Field | Entry |
 |---|---|
@@ -218,3 +194,27 @@ Built to answer a hard research question: how good is an AI agent at breaking in
 ```
 
 ![RedGrid Eval walkthrough](../images/brand-03-redgrid-eval.gif)
+
+---
+
+## 9. RedGrid
+
+| Field | Entry |
+|---|---|
+| Project name | **RedGrid — Agentic Red Team for Autonomous Pentesting** |
+
+**Description**
+```
+🤖 RedGrid is an LLM-based agentic framework for autonomous black-box penetration testing — the core of my MSc thesis and the KAI ecosystem.
+
+It drives a multi-agent system that reasons and executes across long-horizon attack chains — reconnaissance, exploitation, and privilege escalation — against targets it knows nothing about in advance. Built with Next.js and TypeScript and fully containerized with Docker, it turns the research question "can an AI agent break into a system it has never seen?" into a running system.
+
+• Autonomous black-box penetration testing over long-horizon attack chains
+• Multi-agent orchestration for recon, exploitation and privilege escalation
+• Next.js + TypeScript control surface, fully containerized with Docker
+• The offensive half of the RedGrid research line (paired with RedGrid Eval)
+
+🔗 Live: https://redgrid.kaiofficial.xyz
+```
+
+![RedGrid walkthrough](../images/brand-02-redgrid.gif)
