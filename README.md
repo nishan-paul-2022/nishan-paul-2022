@@ -76,8 +76,6 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 
 ## 🛡️ The KAI Brand
 
-> *Our open-source software brand focused on agentic cybersecurity systems.*
-
 <div align="center">
   <a href="https://kaiofficial.xyz" target="_blank" rel="noopener noreferrer">
     <img src="images/logo-kai-engine.svg" width="100%" alt="KAI — autonomous offensive-security engine" />
