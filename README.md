@@ -79,16 +79,10 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 > *My open-source software brand focused on agentic cybersecurity systems.*
 
 <div align="center">
-  <table align="center" style="width: 100%; border-collapse: collapse;">
-    <tr>
-      <td align="center" style="padding: 30px; border: 1px solid #30363d; border-radius: 12px; background-color: rgba(48, 54, 61, 0.1);">
-        <a href="https://kaiofficial.xyz" target="_blank" rel="noopener noreferrer">
-          <img src="https://img.shields.io/badge/OSS_Brand-KAI-purple?style=for-the-badge&logo=vercel&logoColor=white" alt="KAI" />
-        </a>
-        <h3><i>“KAI builds AI-powered, open-source systems to orchestrate autonomous defense and eliminate threats across the cyber domain.”</i></h3>
-      </td>
-    </tr>
-  </table>
+  <a href="https://kaiofficial.xyz" target="_blank" rel="noopener noreferrer">
+    <img src="images/logo-kai-engine.svg" width="100%" alt="KAI — autonomous offensive-security engine" />
+  </a>
+  <h3><i>“KAI builds AI-powered, open-source systems to orchestrate autonomous defense and eliminate threats across the cyber domain.”</i></h3>
 </div>
 
 <br/>
@@ -609,7 +603,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
   <br />
   <i>"A legend, Mr. Wayne."</i>
   <br />
-  — <b>Batman Begins (2005)</b>
+  — <b>Henri Ducard, Batman Begins (2005)</b>
 </div>
 
 ---
@@ -617,7 +611,5 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 ## 🎓 Education — Through the Years
 
 <div align="center">
-  <a href="https://www.du.ac.bd/" target="_blank" rel="noopener noreferrer">
-    <img src="images/logo-education.svg" width="100%" alt="Education slideshow — Motijheel Govt. Boys' High School, Notre Dame College, CUET, University of Dhaka" />
-  </a>
+  <img src="images/logo-education.svg" width="100%" alt="Education slideshow — Motijheel Govt. Boys' High School, Notre Dame College, CUET, University of Dhaka" />
 </div>
