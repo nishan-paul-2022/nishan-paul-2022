@@ -1,3 +1,4 @@
+<img align="left" width="32" src="images/spacer.png" alt="" />
 <img align="right" width="32" src="images/logo-brand.svg" alt="KAI app showcase" />
 
 <div align="center">
