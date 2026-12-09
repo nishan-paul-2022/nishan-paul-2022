@@ -18,8 +18,6 @@ REPOS = $(shell find "$(REPOS_DIR)" -maxdepth 1 -mindepth 1 -type d -exec test -
 help:
 	@echo "  make pull           Pull desc+topics for Documents/ repos from $(ACCT_A) -> $(DATAFILE)"
 	@echo "  make push           Apply $(DATAFILE) to BOTH accounts"
-	@echo ""
-	@echo "CSV columns: repo,description,topics   (topics = space-separated)"
 
 pull:
 	@mkdir -p $(dir $(DATAFILE))
