@@ -44,7 +44,7 @@
 
 Hi, I'm **Paul** — a software engineer building intelligent, secure, and scalable digital systems. My work sits at the convergence of **Agentic AI** and **Cybersecurity**, where I use autonomous multi-agent orchestration to attack, defend, and harden digital ecosystems end-to-end. I design and ship full products: from LLM pentesting agents and vulnerable-by-design labs to production web apps, microservice platforms, and the deployment pipelines that run them.
 
-- 🎓 **Professional Master's in Information & Cyber Security** — [**University of Dhaka**](https://www.du.ac.bd/) · *Ongoing* (CGPA **3.88 / 4.00**)
+- 🎓 **Professional Master's in Information & Cyber Security** — [**University of Dhaka**](https://www.du.ac.bd/) · *Ongoing*
 - 🎓 **BSc in Computer Science & Engineering** — [**Chittagong University of Engineering & Technology (CUET)**](https://www.cuet.ac.bd/)
 - 🎓 **Higher Secondary Certificate (HSC)** — [**Notre Dame College, Dhaka**](https://ndc.edu.bd/)
 - 🎓 **Secondary School Certificate (SSC)** — [**Motijheel Govt. Boys’ High School**](https://mgbhs.edu.bd/)
