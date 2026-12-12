@@ -33,10 +33,10 @@
   </p>
 
   <p align="center">
-    <img src="https://img.shields.io/badge/Repositories-43-6e40c9?style=flat-square&logo=github&logoColor=white" alt="Repos" />
+    <img src="https://img.shields.io/badge/Repositories-44-6e40c9?style=flat-square&logo=github&logoColor=white" alt="Repos" />
     <img src="https://img.shields.io/badge/Commits-10,000+-a371f7?style=flat-square&logo=git&logoColor=white" alt="Commits" />
     <img src="https://img.shields.io/badge/Live_KAI_Apps-7-00F07C?style=flat-square&logo=vercel&logoColor=black" alt="Live Apps" />
-    <img src="https://img.shields.io/badge/Coding_Streak-340+_days-f85149?style=flat-square&logo=hotjar&logoColor=white" alt="Streak" />
+    <img src="https://img.shields.io/badge/Coding_Streak-349_days-f85149?style=flat-square&logo=hotjar&logoColor=white" alt="Streak" />
   </p>
 
 </div>
@@ -87,7 +87,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 
 ## 🌌 KAI Ecosystem
 
-> *Live products running in production — every live link verified **HTTP 200** (2026-12-08) — alongside research & security tooling across the ecosystem.*
+> *Live products running in production — every live link verified **HTTP 200** (2026-12-12) — alongside research & security tooling across the ecosystem.*
 
 <div align="center">
   <img src="https://img.shields.io/badge/kaiofficial.xyz-LIVE-00F07C?style=flat-square&logo=statuspage&logoColor=black" />
@@ -234,7 +234,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 | 📊 [**redgrid-eval**](https://github.com/nishan-paul-2022/redgrid-eval-an-evaluation-platform-for-pentesting-agent) | Evaluation platform that benchmarks pentesting agents. | ![Commits](https://img.shields.io/badge/301_commits-a371f7?style=flat-square) |
 | 🧪 [**redgrid-lab**](https://github.com/nishan-paul-2022/redgrid-lab-a-vulnerable-app) | Vulnerable-by-design target with 7 deliberate CVEs/CWEs. | ![Commits](https://img.shields.io/badge/100_commits-a371f7?style=flat-square) |
 | 🛠️ [**redgrid-thesis-toolkit**](https://github.com/nishan-paul-2022/redgrid-thesis-and-research-toolkit) | Make-driven LaTeX build system for the research corpus. | ![Commits](https://img.shields.io/badge/425_commits-a371f7?style=flat-square) |
-| 📄 [**redgrid-research-paper**](https://github.com/nishan-paul-2022/redgrid-research-paper) | The academic paper behind the framework. | ![Commits](https://img.shields.io/badge/109_commits-a371f7?style=flat-square) |
+| 📄 [**redgrid-research-paper**](https://github.com/nishan-paul-2022/redgrid-research-paper) | The academic paper behind the framework. | ![Commits](https://img.shields.io/badge/128_commits-a371f7?style=flat-square) |
 
 </div>
 
@@ -262,7 +262,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 | **Virtual Judge** | [`nishan007`](https://vjudge.net/user/nishan007) | `███░░░░░░░` **81** | ![Status](https://img.shields.io/badge/Active-Profile-red?style=flat-square) |
 | **UVA Judge** | [`nishan-paul`](https://uhunt.onlinejudge.org/id/897154) | `█░░░░░░░░░` **14** | ![Status](https://img.shields.io/badge/Active-Profile-blue?style=flat-square) |
 
-<sub>Codeforces solve count &amp; peak rating verified via the official Codeforces API (2026-12-08). Other platforms link to live public profiles.</sub>
+<sub>Codeforces solve count &amp; peak rating verified via the official Codeforces API (2026-12-12). Other platforms link to live public profiles.</sub>
 
 </div>
 
@@ -423,7 +423,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 
 ## 📊 Global Insights
 
-> *Computed directly from local Git history across all **43** repositories on **2026-12-08**. “Source LOC” counts tracked source &amp; markup lines only — excluding data files, lockfiles, generated assets, and documentation.*
+> *Computed directly from local Git history across all **44** repositories on **2026-12-12**. “Source LOC” counts tracked source &amp; markup lines only — excluding data files, lockfiles, generated assets, and documentation.*
 
 <div align="center">
   <table width="100%" style="border-collapse: collapse; border: none; border-spacing: 15px;">
@@ -440,7 +440,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
     </tr>
     <tr>
       <td width="33%" align="center" style="padding: 25px; border: 1px solid #30363d; border-radius: 15px; background: rgba(248, 81, 73, 0.05);">
-        <img src="https://img.shields.io/badge/CODING_STREAK-340+_DAYS_🔥-f85149?style=for-the-badge&logo=hotjar&logoColor=white" height="35" />
+        <img src="https://img.shields.io/badge/CODING_STREAK-349_DAYS_🔥-f85149?style=for-the-badge&logo=hotjar&logoColor=white" height="35" />
       </td>
       <td width="33%" align="center" style="padding: 25px; border: 1px solid #30363d; border-radius: 15px; background: rgba(210, 153, 34, 0.05);">
         <img src="https://img.shields.io/badge/SYSTEM_DENSITY-12k_LOC/REPO-d29922?style=for-the-badge&logo=files&logoColor=white" height="35" />
@@ -456,7 +456,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 
 ## 🛠️ Tech Stack
 
-> *Share of source &amp; markup across all 43 repositories (data/docs/config excluded).*
+> *Share of source &amp; markup across all 44 repositories (data/docs/config excluded).*
 
 <div align="center">
   <img src='https://img.shields.io/badge/TypeScript-32%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white' />
@@ -487,9 +487,9 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 
 ---
 
-## 📁 Repositories — All 43
+## 📁 Repositories — All 44
 
-> *Every active repository, grouped by domain. Commit counts are from local Git history (2026-12-08). Click any section to expand.*
+> *Every active repository, grouped by domain. Commit counts are from local Git history (2026-12-12). Click any section to expand.*
 
 <details open>
 <summary><b>🛡️ Agentic Cybersecurity — KAI Core &amp; Research (12)</b></summary>
@@ -500,13 +500,13 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 | 🤖 [redgrid-agentic-red-team](https://github.com/nishan-paul-2022/redgrid-agentic-red-team) | LLM agent for black-box pentesting · **LIVE** | `2,173` |
 | 📊 [redgrid-eval](https://github.com/nishan-paul-2022/redgrid-eval-an-evaluation-platform-for-pentesting-agent) | Pentest-agent evaluation platform · **LIVE** | `301` |
 | 🛠️ [redgrid-thesis-and-research-toolkit](https://github.com/nishan-paul-2022/redgrid-thesis-and-research-toolkit) | LaTeX build system for the research corpus | `425` |
-| 🛡️ [hackathon-national-cyber-drill-2026](https://github.com/nishan-paul-2022/hackathon-national-cyber-drill-2026) | Team SAYFSEC writeups &amp; workspace | `136` |
-| 📄 [redgrid-research-paper](https://github.com/nishan-paul-2022/redgrid-research-paper) | Academic paper behind RedGrid | `109` |
+| 🛡️ [hackathon-national-cyber-drill-2026](https://github.com/nishan-paul-2022/hackathon-national-cyber-drill-2026) | Team SAYFSEC writeups &amp; workspace | `139` |
+| 📄 [redgrid-research-paper](https://github.com/nishan-paul-2022/redgrid-research-paper) | Academic paper behind RedGrid | `128` |
 | 🧪 [redgrid-lab-a-vulnerable-app](https://github.com/nishan-paul-2022/redgrid-lab-a-vulnerable-app) | Vulnerable-by-design target (7 CVE/CWE) | `100` |
 | 🧩 [report-interoperability-agentic-ai-legacy-soc](https://github.com/nishan-paul-2022/report-an-interoperability-framework-for-integrating-agentic-ai-with-legacy-soc-infrastructure) | Agentic-AI ↔ legacy-SOC framework | `29` |
 | 🗜️ [report-evasion-aware-malicious-archive-detector](https://github.com/nishan-paul-2022/report-evasion-aware-malicious-archive-detector) | ZipWarden — malicious ZIP detection | `22` |
 | 🕵️ [bluegrid-agentic-blue-team](https://github.com/nishan-paul-2022/bluegrid-agentic-blue-team) | Agentic blue-team counterpart | `7` |
-| 🍯 [report-agentic-honeypot-cyber-deception](https://github.com/nishan-paul-2022/report-agentic-honeypot-based-cyber-deception) | Honeypot-based deception vs LLM agents | `2` |
+| 🍯 [report-agentic-honeypot-cyber-deception](https://github.com/nishan-paul-2022/report-agentic-honeypot-based-cyber-deception) | Honeypot-based deception vs LLM agents | `3` |
 | 🧠 [report-siem-gpt-explainable-security](https://github.com/nishan-paul-2022/report-siem-gpt-explainable-security-intelligence) | Explainable security intelligence | `1` |
 | 💳 [report-mobile-financial-fraud-prevention](https://github.com/nishan-paul-2022/report-mobile-financial-service-fraud-prevention) | MFS fraud-prevention research | `1` |
 
@@ -532,8 +532,8 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 | Repository | Focus | Commits |
 | :--- | :--- | :---: |
 | 🎬 [media-ai-celebrity-ad-platform](https://github.com/nishan-paul-2022/media-ai-celebrity-ad-platform) | Microservice ad platform (Next.js · Flutter · Kong) | `1,583` |
-| 🛍️ [easyfashion-e-commerce-web-app](https://github.com/nishan-paul-2022/easyfashion-e-commerce-web-app) | Full-stack e-commerce (Next.js · NestJS) · **LIVE** | `337` |
-| 📱 [joblio-job-application-manager](https://github.com/nishan-paul-2022/joblio-job-application-manager) | Job-application tracker | `225` |
+| 🛍️ [easyfashion-e-commerce-web-app](https://github.com/nishan-paul-2022/easyfashion-e-commerce-web-app) | Full-stack e-commerce (Next.js · NestJS) · **LIVE** | `338` |
+| 📱 [joblio-job-application-manager](https://github.com/nishan-paul-2022/joblio-job-application-manager) | Job-application tracker | `272` |
 | 🧲 [recrutar](https://github.com/nishan-paul-2022/recrutar) | Recruitment web platform | `58` |
 | 🌍 [column-simple-blogging-site](https://github.com/nishan-paul-2022/column-simple-blogging-site) | Blogging platform | `76` |
 | 🧪 [practice-code-for-web-developing](https://github.com/nishan-paul-2022/practice-code-for-web-developing) | Web-dev practice builds | `8` |
@@ -545,12 +545,13 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 </details>
 
 <details open>
-<summary><b>🧠 ML · Vision · Research Tooling (5)</b></summary>
+<summary><b>🧠 ML · Vision · Research Tooling (6)</b></summary>
 <br />
 
 | Repository | Focus | Commits |
 | :--- | :--- | :---: |
-| 🔎 [paperhunter-research-paper-discovery](https://github.com/nishan-paul-2022/paperhunter-research-paper-discovery) | Evidence-grounded paper discovery at scale | `372` |
+| 🔎 [paperhunter-research-paper-discovery](https://github.com/nishan-paul-2022/paperhunter-research-paper-discovery) | Evidence-grounded paper discovery at scale | `391` |
+| 🖼️ [captrans-image-captioning-using-vit-encoder-gpt2-decoder](https://github.com/nishan-paul-2022/captrans-image-captioning-using-vit-encoder-gpt2-decoder) | BSc thesis — ViT encoder + GPT-2 decoder (Flickr8k) | `5` |
 | 📈 [performance-evaluation-for-myself](https://github.com/nishan-paul-2022/performance-evaluation-for-myself) | Self-analytics &amp; evaluation | `14` |
 | 👁️ [learn-opencv](https://github.com/nishan-paul-2022/learn-opencv) | Computer-vision experiments | `12` |
 | 🩺 [report-cough-type-chronic-disease-prediction](https://github.com/nishan-paul-2022/report-cough-type-chronic-disease-prediction) | Cough-based disease prediction | `11` |
@@ -567,8 +568,8 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 | 📚 [PMICS-July-2025-Batch-05](https://github.com/nishan-paul-2022/PMICS-July-2025-Batch-05) | MSc coursework &amp; labs (DU) | `2,214` |
 | 🟨 [javascript](https://github.com/nishan-paul-2022/javascript) | JavaScript deep-dives | `247` |
 | 🔡 [language-c](https://github.com/nishan-paul-2022/language-c) | C language &amp; systems | `104` |
-| 🧩 [fringecore-coding-interview-preparation](https://github.com/nishan-paul-2022/fringecore-coding-interview-preparation) | Interview preparation | `77` |
-| ✨ [GRE-IELTS-Preparation](https://github.com/nishan-paul-2022/GRE-IELTS-Preparation) | Higher-study prep | `29` |
+| 🧩 [fringecore-coding-interview-preparation](https://github.com/nishan-paul-2022/fringecore-coding-interview-preparation) | Interview preparation | `78` |
+| 🎓 [PhD-Admission-Package](https://github.com/nishan-paul-2022/PhD-Admission-Package) | PhD application hub — CS · AI · Cybersecurity (2027–28) | `30` |
 | 🎵 [sonix-desktop-media-player](https://github.com/nishan-paul-2022/sonix-desktop-media-player) | Desktop media player | `20` |
 | 🖥️ [desktop-app-for-cryptography](https://github.com/nishan-paul-2022/desktop-app-for-cryptography) | Cryptography desktop app | `8` |
 | 🧮 [problem-and-algorithm](https://github.com/nishan-paul-2022/problem-and-algorithm) | Algorithm problem sets | `7` |
@@ -584,7 +585,7 @@ Hi, I'm **Paul** — a software engineer building intelligent, secure, and scala
 | Repository | Focus | Commits |
 | :--- | :--- | :---: |
 | 📓 [docs](https://github.com/nishan-paul-2022/docs) | Notes &amp; documentation | `233` |
-| 🏠 [nishan-paul-2022](https://github.com/nishan-paul-2022/nishan-paul-2022) | This profile README | `106` |
+| 🏠 [nishan-paul-2022](https://github.com/nishan-paul-2022/nishan-paul-2022) | This profile README | `159` |
 
 </details>
 
